@@ -1,0 +1,413 @@
+{
+  "note": "数据来自《国庆好物节活动效果分析》Excel 的汇总页；明细与用户信息未包含在仓库中。",
+  "funnel": [
+    {
+      "stage": "广告曝光",
+      "users": 22572
+    },
+    {
+      "stage": "广告点击",
+      "users": 1907
+    },
+    {
+      "stage": "参与",
+      "users": 489
+    },
+    {
+      "stage": "达标",
+      "users": 396
+    }
+  ],
+  "resource": [
+    {
+      "location": "首页-通栏单帧推广位/首页—首页图文",
+      "click": 676,
+      "expose": 18348,
+      "ctr": 0.04
+    },
+    {
+      "location": "发现-热门活动",
+      "click": 96,
+      "expose": 5273,
+      "ctr": 0.02
+    },
+    {
+      "location": "首页-首页广告弹窗/首页—首页弹窗",
+      "click": 1151,
+      "expose": 1260,
+      "ctr": 0.91
+    },
+    {
+      "location": "首页-开机大屏",
+      "click": 64,
+      "expose": 961,
+      "ctr": 0.07
+    }
+  ],
+  "hourly": [
+    {
+      "hour": 0,
+      "click": 87,
+      "expose": 1555,
+      "ctr": 0.0559
+    },
+    {
+      "hour": 1,
+      "click": 27,
+      "expose": 975,
+      "ctr": 0.0277
+    },
+    {
+      "hour": 2,
+      "click": 18,
+      "expose": 738,
+      "ctr": 0.0244
+    },
+    {
+      "hour": 3,
+      "click": 6,
+      "expose": 681,
+      "ctr": 0.0088
+    },
+    {
+      "hour": 4,
+      "click": 28,
+      "expose": 811,
+      "ctr": 0.0345
+    },
+    {
+      "hour": 5,
+      "click": 76,
+      "expose": 1425,
+      "ctr": 0.0533
+    },
+    {
+      "hour": 6,
+      "click": 140,
+      "expose": 2857,
+      "ctr": 0.049
+    },
+    {
+      "hour": 7,
+      "click": 193,
+      "expose": 3824,
+      "ctr": 0.0505
+    },
+    {
+      "hour": 8,
+      "click": 161,
+      "expose": 3491,
+      "ctr": 0.0461
+    },
+    {
+      "hour": 9,
+      "click": 103,
+      "expose": 2973,
+      "ctr": 0.0346
+    },
+    {
+      "hour": 10,
+      "click": 119,
+      "expose": 2721,
+      "ctr": 0.0437
+    },
+    {
+      "hour": 11,
+      "click": 99,
+      "expose": 2455,
+      "ctr": 0.0403
+    },
+    {
+      "hour": 12,
+      "click": 74,
+      "expose": 2426,
+      "ctr": 0.0305
+    },
+    {
+      "hour": 13,
+      "click": 89,
+      "expose": 2376,
+      "ctr": 0.0375
+    },
+    {
+      "hour": 14,
+      "click": 85,
+      "expose": 2294,
+      "ctr": 0.0371
+    },
+    {
+      "hour": 15,
+      "click": 72,
+      "expose": 2175,
+      "ctr": 0.0331
+    },
+    {
+      "hour": 16,
+      "click": 58,
+      "expose": 2282,
+      "ctr": 0.0254
+    },
+    {
+      "hour": 17,
+      "click": 68,
+      "expose": 2614,
+      "ctr": 0.026
+    },
+    {
+      "hour": 18,
+      "click": 94,
+      "expose": 2767,
+      "ctr": 0.034
+    },
+    {
+      "hour": 19,
+      "click": 97,
+      "expose": 2932,
+      "ctr": 0.0331
+    },
+    {
+      "hour": 20,
+      "click": 106,
+      "expose": 3262,
+      "ctr": 0.0325
+    },
+    {
+      "hour": 21,
+      "click": 137,
+      "expose": 3509,
+      "ctr": 0.039
+    },
+    {
+      "hour": 22,
+      "click": 106,
+      "expose": 3490,
+      "ctr": 0.0304
+    },
+    {
+      "hour": 23,
+      "click": 94,
+      "expose": 2821,
+      "ctr": 0.0333
+    }
+  ],
+  "join_by_hour": [
+    {
+      "hour": 0,
+      "join": 25
+    },
+    {
+      "hour": 1,
+      "join": 9
+    },
+    {
+      "hour": 2,
+      "join": 4
+    },
+    {
+      "hour": 3,
+      "join": 1
+    },
+    {
+      "hour": 4,
+      "join": 2
+    },
+    {
+      "hour": 5,
+      "join": 15
+    },
+    {
+      "hour": 6,
+      "join": 26
+    },
+    {
+      "hour": 7,
+      "join": 49
+    },
+    {
+      "hour": 8,
+      "join": 34
+    },
+    {
+      "hour": 9,
+      "join": 27
+    },
+    {
+      "hour": 10,
+      "join": 23
+    },
+    {
+      "hour": 11,
+      "join": 27
+    },
+    {
+      "hour": 12,
+      "join": 15
+    },
+    {
+      "hour": 13,
+      "join": 20
+    },
+    {
+      "hour": 14,
+      "join": 21
+    },
+    {
+      "hour": 15,
+      "join": 14
+    },
+    {
+      "hour": 16,
+      "join": 19
+    },
+    {
+      "hour": 17,
+      "join": 8
+    },
+    {
+      "hour": 18,
+      "join": 12
+    },
+    {
+      "hour": 19,
+      "join": 23
+    },
+    {
+      "hour": 20,
+      "join": 27
+    },
+    {
+      "hour": 21,
+      "join": 35
+    },
+    {
+      "hour": 22,
+      "join": 25
+    },
+    {
+      "hour": 23,
+      "join": 28
+    }
+  ],
+  "correlation": [
+    {
+      "hour": 0,
+      "expose": 1555,
+      "join": 25
+    },
+    {
+      "hour": 1,
+      "expose": 975,
+      "join": 9
+    },
+    {
+      "hour": 2,
+      "expose": 738,
+      "join": 4
+    },
+    {
+      "hour": 3,
+      "expose": 681,
+      "join": 1
+    },
+    {
+      "hour": 4,
+      "expose": 811,
+      "join": 2
+    },
+    {
+      "hour": 5,
+      "expose": 1425,
+      "join": 15
+    },
+    {
+      "hour": 6,
+      "expose": 2857,
+      "join": 26
+    },
+    {
+      "hour": 7,
+      "expose": 3824,
+      "join": 49
+    },
+    {
+      "hour": 8,
+      "expose": 3491,
+      "join": 34
+    },
+    {
+      "hour": 9,
+      "expose": 2973,
+      "join": 27
+    },
+    {
+      "hour": 10,
+      "expose": 2721,
+      "join": 23
+    },
+    {
+      "hour": 11,
+      "expose": 2455,
+      "join": 27
+    },
+    {
+      "hour": 12,
+      "expose": 2426,
+      "join": 15
+    },
+    {
+      "hour": 13,
+      "expose": 2376,
+      "join": 20
+    },
+    {
+      "hour": 14,
+      "expose": 2294,
+      "join": 21
+    },
+    {
+      "hour": 15,
+      "expose": 2175,
+      "join": 14
+    },
+    {
+      "hour": 16,
+      "expose": 2282,
+      "join": 19
+    },
+    {
+      "hour": 17,
+      "expose": 2614,
+      "join": 8
+    },
+    {
+      "hour": 18,
+      "expose": 2767,
+      "join": 12
+    },
+    {
+      "hour": 19,
+      "expose": 2932,
+      "join": 23
+    },
+    {
+      "hour": 20,
+      "expose": 3262,
+      "join": 27
+    },
+    {
+      "hour": 21,
+      "expose": 3509,
+      "join": 35
+    },
+    {
+      "hour": 22,
+      "expose": 3490,
+      "join": 25
+    },
+    {
+      "hour": 23,
+      "expose": 2821,
+      "join": 28
+    }
+  ]
+}
