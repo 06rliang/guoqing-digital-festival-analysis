@@ -1,0 +1,2 @@
+# 本项目仅使用 Python 标准库（math / statistics / dataclasses），无需安装第三方包。
+# Python >= 3.9
